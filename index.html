@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ديوان المستشار | رفيق سامي نجيب</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,Arial,sans-serif}
+body{background:#070814;color:#fff;overflow-x:hidden}
+@keyframes balance{0%,100%{transform:rotate(2.5deg)}50%{transform:rotate(-2.5deg)}}
+@keyframes panL{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+@keyframes panR{0%,100%{transform:translateY(8px)}50%{transform:translateY(0)}}
+@keyframes shine{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+@keyframes glowPulse{0%,100%{box-shadow:0 0 20px rgba(212,175,55,.4)}50%{box-shadow:0 0 45px rgba(212,175,55,.9)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes sparkle{0%,100%{opacity:.3}50%{opacity:1}}
+
+.hero{position:relative;background:radial-gradient(circle at 50% 0%,#1c1c38 0%,#070814 60%,#000 100%);padding:30px 20px 10px;text-align:center;overflow:hidden}
+.hero:before{content:'✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦ ✦';position:absolute;top:10px;left:0;right:0;color:#d4af37;opacity:.25;font-size:12px;letter-spacing:8px}
+.royal-line{display:flex;align-items:center;justify-content:center;gap:12px;margin:10px 0;color:#d4af37;font-size:13px;letter-spacing:3px}
+.royal-line:before,.royal-line:after{content:'';width:50px;height:1px;background:linear-gradient(90deg,transparent,#d4af37);display:block}
+.royal-line:after{background:linear-gradient(90deg,#d4af37,transparent)}
+
+/* ميزان واقعي */
+.scale-real{width:220px;margin:8px auto 0;animation:float 5s ease-in-out infinite;filter:drop-shadow(0 12px 20px rgba(212,175,55,.35))}
+.balance-beam{transform-origin:110px 38px;animation:balance 4s ease-in-out infinite}
+.pan-left-g{animation:panL 4s ease-in-out infinite}
+.pan-right-g{animation:panR 4s ease-in-out infinite}
+
+.hero h1{font-size:40px;line-height:1.1;background:linear-gradient(90deg,#d4af37,#fff8c9,#d4af37,#fff3a6);background-size:200% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:shine 3s linear infinite;font-weight:900;margin-top:5px}
+.hero h1 span{display:block;font-size:19px;color:#e8e0c0;-webkit-text-fill-color:#e8e0c0;margin-top:8px;font-weight:400}
+.hero p{color:#b8bde0;font-size:14px;line-height:1.8;max-width:480px;margin:12px auto 0}
+
+.name-box{margin:20px;background:linear-gradient(135deg,#1e1b0a,#3a2f0a,#1e1b0a);border:2px solid #d4af37;border-radius:24px;padding:22px;text-align:center;position:relative}
+.name-box b{font-size:30px;color:#f5d76e;display:block}
+.name-box .title{color:#fff;font-size:15px;font-weight:700;margin-top:8px;line-height:1.7}
+.name-box .line{width:70px;height:2px;background:#d4af37;margin:12px auto 0}
+
+.download{margin:0 20px;text-align:center}
+.download-btn{display:block;background:linear-gradient(135deg,#d4af37,#fff3a6,#d4af37);background-size:200% auto;animation:shine 2.5s linear infinite,glowPulse 2s infinite;color:#000!important;text-decoration:none;padding:20px;border-radius:20px;font-size:22px;font-weight:900}
+.download-btn small{display:block;font-size:13px;font-weight:500;margin-top:5px}
+.trust{color:#9aa3c5;font-size:12px;margin-top:10px}
+
+.services{padding:20px}
+.services h3{text-align:center;color:#f5d76e;font-size:20px;margin-bottom:6px}
+.services .sub{text-align:center;color:#9aa3c5;font-size:13px;margin-bottom:15px}
+.s-card{display:flex;gap:14px;align-items:flex-start;background:linear-gradient(180deg,#15152d,#0e0e20);border:1px solid #2a2a4a;border-radius:18px;padding:16px;margin-bottom:12px}
+.s-card .icon{width:48px;height:48px;min-width:48px;background:linear-gradient(135deg,#d4af37,#f5d76e);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:24px}
+.s-card b{font-size:15px;color:#fff;display:block;margin-bottom:5px}
+.s-card p{font-size:13px;color:#aab0cc;line-height:1.7}
+
+.always{margin:0 20px;background:linear-gradient(135deg,#0a3d2a,#0f5a3d);border:1px solid #25d366;border-radius:20px;padding:18px;text-align:center}
+.always div{font-size:28px}
+.always b{font-size:16px;display:block;margin:6px 0}
+.always p{font-size:13px;color:#c8f5d8;line-height:1.7}
+
+.steps{margin:20px;background:#fff;color:#111;border-radius:20px;padding:20px}
+.steps h3{text-align:center;margin-bottom:14px}
+.step{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.num{width:32px;height:32px;min-width:32px;background:#0a0f1e;color:#d4af37;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900}
+.step p{font-size:14px;line-height:1.6}
+.whats{display:block;margin:0 20px 12px;background:#25D366;color:#fff!important;text-decoration:none;text-align:center;padding:17px;border-radius:16px;font-weight:800;font-size:17px}
+.call{display:block;margin:0 20px 15px;border:1px solid #d4af37;color:#f5d76e!important;text-decoration:none;text-align:center;padding:15px;border-radius:16px;font-weight:700}
+.footer{text-align:center;color:#6b7894;font-size:12px;padding:0 20px 35px;line-height:1.8}
+.footer b{color:#d4af37}
+</style>
+</head>
+<body>
+<div class="hero">
+<div style="font-size:22px;animation:sparkle 2s infinite">👑</div>
+<div class="royal-line">✦ ديوان المستشار ✦</div>
+
+<!-- ميزان عدالة واقعي -->
+<svg class="scale-real" viewBox="0 0 220 190" xmlns="http://www.w3.org/2000/svg">
+  <!-- القاعدة -->
+  <ellipse cx="110" cy="178" rx="55" ry="8" fill="#8a6d1a"/>
+  <rect x="100" y="150" width="20" height="28" rx="3" fill="url(#gold)"/>
+  <rect x="104" y="85" width="12" height="65" rx="3" fill="url(#gold)"/>
+  <circle cx="110" cy="80" r="10" fill="#f5d76e" stroke="#8a6d1a" stroke-width="2"/>
+  <circle cx="110" cy="38" r="5" fill="#f5d76e"/>
+  <rect x="106" y="38" width="8" height="42" fill="#d4af37"/>
+  <g class="balance-beam">
+    <rect x="20" y="34" width="180" height="7" rx="4" fill="url(#gold)"/>
+    <circle cx="20" cy="37" r="6" fill="#f5d76e"/>
+    <circle cx="200" cy="37" r="6" fill="#f5d76e"/>
+  </g>
+  <!-- كفة شمال -->
+  <g class="pan-left-g">
+    <line x1="20" y1="40" x2="6" y2="95" stroke="#d4af37" stroke-width="1.5"/>
+    <line x1="20" y1="40" x2="34" y2="95" stroke="#d4af37" stroke-width="1.5"/>
+    <line x1="20" y1="40" x2="20" y2="95" stroke="#d4af37" stroke-width="1.5"/>
+    <path d="M0 95 Q20 125 40 95 Q20 102 0 95" fill="#f5d76e" stroke="#8a6d1a" stroke-width="1.5"/>
+  </g>
+  <!-- كفة يمين -->
+  <g class="pan-right-g">
+    <line x1="200" y1="40" x2="186" y2="95" stroke="#d4af37" stroke-width="1.5"/>
+    <line x1="200" y1="40" x2="214" y2="95" stroke="#d4af37" stroke-width="1.5"/>
+    <line x1="200" y1="40" x2="200" y2="95" stroke="#d4af37" stroke-width="1.5"/>
+    <path d="M180 95 Q200 125 220 95 Q200 102 180 95" fill="#f5d76e" stroke="#8a6d1a" stroke-width="1.5"/>
+  </g>
+  <defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a6d1a"/><stop offset=".5" stop-color="#f5d76e"/><stop offset="1" stop-color="#8a6d1a"/></linearGradient></defs>
+</svg>
+
+<h1>ديوان المستشار<span>خدمات قانونية متكاملة</span></h1>
+<p>العدالة .. هيبة .. وخبرة تليق بك. تطبيقك القانوني الأول بين إيديك.</p>
+</div>
+
+<div class="name-box">
+<b>رفيق سامي نجيب</b>
+<div class="title">المحامي بالنقض والإدارية<br>والدستورية العليا</div>
+<div class="line"></div>
+</div>
+
+<div class="download">
+<a class="download-btn" href="https://www.mediafire.com/file/3hx9mw7irazy93a/%25D8%25AF%25D9%258A%25D9%2588%25D8%25A7%25D9%2586_%25D8%25A7%25D9%2584%25D9%2585%25D8%25B3%25D8%25AA%25D8%25B4%25D8%25A7%25D8%25B1_%25D9%2584%25D9%2584%25D8%25AE%25D8%25AF%25D9%2585%25D8%25A7%25D8%25AA_%25D8%25A7%25D9%2584%25D9%2582%25D8%25A7%25D9%2586%25D9%2588%25D9%2586%25D9%258A%25D8%25A9.apk/file">📥 تحميل تطبيق ديوان المستشار<small>اضغط هنا لتحميل التطبيق الرسمي - مجاناً</small></a>
+<div class="trust">⭐ 4.9 | أكثر من 1000 عميل يثقون بنا | آمن 100%</div>
+</div>
+
+<div class="services">
+<h3>ماذا يقدم لك التطبيق؟</h3>
+<div class="sub">كل خدمات المكتب بقت في موبايلك</div>
+
+<div class="s-card"><div class="icon">📝</div><div><b>صياغة فورية للعقود</b><p>صياغة عقودك في ثواني، بشكل قانوني محكم وجاهز للطباعة والتوقيع.</p></div></div>
+
+<div class="s-card"><div class="icon">📅</div><div><b>حجز استشارات قانونية</b><p>احجز استشارتك بالطريقة اللي تناسبك: <b style="color:#f5d76e">في المكتب - اتصال هاتفي - فيديو Zoom</b></p></div></div>
+
+<div class="s-card"><div class="icon">🔍</div><div><b>استعلام الموكلين أون لاين</b><p>استعلم عن قضيتك وملفك أون لاين من على التطبيق، في أي وقت ومن أي مكان.</p></div></div>
+
+<div class="s-card"><div class="icon">🔄</div><div><b>تحديث مستمر لموقف الدعاوي</b><p>تابع كل جديد في دعواك، جلسات، قرارات، وأحكام أول بأول بتحديث فوري.</p></div></div>
+
+<div class="s-card"><div class="icon">💬</div><div><b>التواصل مع فريق العمل</b><p>تواصل مباشر مع فريق عمل المكتب للرد على كل استفساراتك ومتابعة طلباتك.</p></div></div>
+</div>
+
+<div class="always">
+<div>🕐</div>
+<b>التطبيق يعمل بشكل آلي على مدار 24 ساعة</b>
+<p>طوال أيام الأسبوع .. اطلب، استعلم، واحجز في أي وقت، حتى والمكتب مقفول.</p>
+</div>
+
+<div class="steps">
+<h3>✨ كيف تحمل التطبيق؟</h3>
+<div class="step"><div class="num">1</div><p>دوس على <b>تحميل تطبيق ديوان المستشار</b></p></div>
+<div class="step"><div class="num">2</div><p>في ميديا فاير دوس <b>Download</b></p></div>
+<div class="step"><div class="num">3</div><p>افتح الملف ودوس <b>تثبيت</b> ولو طلب السماح دوس <b>السماح</b></p></div>
+</div>
+
+<a class="whats" href="https://wa.me/201276568571">💬 واتساب المكتب - 01276568571</a>
+<a class="call" href="tel:01276568571">📞 اتصل بالمستشار مباشرة</a>
+
+<div class="footer"><b>ديوان المستشار - رفيق سامي نجيب</b><br>المحامي بالنقض والإدارية والدستورية العليا<br>جميع الحقوق محفوظة © 2026</div>
+</body>
+</html>
